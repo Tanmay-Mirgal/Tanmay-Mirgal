@@ -90,38 +90,86 @@ const tanmay = {
 
 <div align="center">
 
+### Programming Languages
+<img src="https://skillicons.dev/icons?i=go,py,ts,js" alt="go, py, ts, js" />
+
 ### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-000000?style=flat-square&logo=react&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-0EA5E9?style=flat-square&logo=tailwind-css&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,redux,tailwind,threejs" alt="html, css, react, nextjs, redux, tailwind, threejs" />
 
-### Backend & Databases
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
+<p>
+<img src="https://api.iconify.design/devicon/zustand.svg?height=48" height="48" alt="Zustand" title="Zustand" />
+&nbsp;
+<img src="https://api.iconify.design/mdi/code-braces.svg?height=48&color=%2338BDF8" height="48" alt="Monaco Editor" title="Monaco Editor" />
+</p>
 
-### ML / DL & Data Science
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+### Backend & Frameworks
+<img src="https://skillicons.dev/icons?i=nodejs,express,graphql,kafka" alt="nodejs, express, graphql, kafka" />
 
-### DevOps & Tools
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<p>
+<img src="https://api.iconify.design/simple-icons/gin.svg?height=48&color=%23008ECF" height="48" alt="Gin" title="Gin" />
+&nbsp;
+<img src="https://api.iconify.design/mdi/swap-horizontal-bold.svg?height=48&color=%2338BDF8" height="48" alt="WebSockets" title="WebSockets" />
+&nbsp;
+<img src="https://api.iconify.design/logos/webrtc.svg?height=48" height="48" alt="WebRTC" title="WebRTC" />
+&nbsp;
+<img src="https://api.iconify.design/devicon/grpc.svg?height=48" height="48" alt="gRPC" title="gRPC" />
+&nbsp;
+<img src="https://api.iconify.design/logos/jwt-icon.svg?height=48" height="48" alt="JWT" title="JWT" />
+&nbsp;
+<img src="https://api.iconify.design/mdi/shield-key.svg?height=48&color=%23EB5424" height="48" alt="OAuth 2.0" title="OAuth 2.0" />
+&nbsp;
+<img src="https://api.iconify.design/simple-icons/betterauth.svg?height=48&color=%238B949E" height="48" alt="Better Auth" title="Better Auth" />
+&nbsp;
+<img src="https://api.iconify.design/simple-icons/clerk.svg?height=48&color=%236C47FF" height="48" alt="Clerk" title="Clerk" />
+&nbsp;
+<img src="https://api.iconify.design/simple-icons/zod.svg?height=48&color=%233E67B1" height="48" alt="Zod" title="Zod" />
+</p>
+
+### Databases & ORMs
+<img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,prisma" alt="postgres, redis, mongodb, prisma" />
+
+<p>
+<img src="https://api.iconify.design/simple-icons/mongoose.svg?height=48&color=%23C0392B" height="48" alt="Mongoose" title="Mongoose" />
+&nbsp;
+<img src="https://api.iconify.design/simple-icons/drizzle.svg?height=48&color=%238DBF2F" height="48" alt="Drizzle" title="Drizzle" />
+&nbsp;
+<img src="https://api.iconify.design/simple-icons/convex.svg?height=48&color=%23EE342F" height="48" alt="Convex" title="Convex" />
+&nbsp;
+<img src="https://api.iconify.design/logos/cloudinary-icon.svg?height=48" height="48" alt="Cloudinary" title="Cloudinary" />
+</p>
+
+### Cloud & DevOps
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,linux,grafana,prometheus" alt="aws, docker, kubernetes, nginx, linux, grafana, prometheus" />
+
+### AI / ML & Data Science
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv" alt="tensorflow, pytorch, sklearn, opencv" />
+
+<p>
+<img src="https://api.iconify.design/simple-icons/langchain.svg?height=48&color=%232E9E87" height="48" alt="LangChain" title="LangChain" />
+&nbsp;
+<img src="https://api.iconify.design/simple-icons/langgraph.svg?height=48&color=%232E9E87" height="48" alt="LangGraph" title="LangGraph" />
+&nbsp;
+<img src="https://api.iconify.design/mdi/database-search.svg?height=48&color=%23A78BFA" height="48" alt="RAG" title="RAG" />
+&nbsp;
+<img src="https://api.iconify.design/simple-icons/pandas.svg?height=48&color=%237C6FD6" height="48" alt="Pandas" title="Pandas" />
+&nbsp;
+<img src="https://api.iconify.design/simple-icons/numpy.svg?height=48&color=%234DABCF" height="48" alt="NumPy" title="NumPy" />
+&nbsp;
+<img src="https://api.iconify.design/devicon/matplotlib.svg?height=48" height="48" alt="Matplotlib" title="Matplotlib" />
+&nbsp;
+<img src="https://api.iconify.design/logos/seaborn-icon.svg?height=48" height="48" alt="Seaborn" title="Seaborn" />
+&nbsp;
+<img src="https://api.iconify.design/simple-icons/mediapipe.svg?height=48&color=%230097A7" height="48" alt="MediaPipe" title="MediaPipe" />
+&nbsp;
+<img src="https://api.iconify.design/simple-icons/nvidia.svg?height=48&color=%2376B900" height="48" alt="NVIDIA Riva" title="NVIDIA Riva" />
+</p>
+
+### Testing & Tools
+<img src="https://skillicons.dev/icons?i=git,jest,postman,figma" alt="git, jest, postman, figma" />
+
+<p>
+<img src="https://api.iconify.design/simple-icons/k6.svg?height=48&color=%237D64FF" height="48" alt="k6" title="k6" />
+</p>
 
 </div>
 
