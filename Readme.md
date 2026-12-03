@@ -8,22 +8,28 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/tanmay-mirgal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:tanmaymirgal26@gmail.com"><img src="https://img.shields.io/badge/Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.kaggle.com/tanmayjitendramirgal"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
-<a href="https://leetcode.com/u/Tanmay_Mirgal/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-<a href="https://tanmay-dev-81mf.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://gitlab.com/Tanmay-Mirgal"><img src="https://img.shields.io/badge/GitLab-FCA121?style=for-the-badge&logo=gitlab&logoColor=white"/></a>
-<a href="https://discord.com/tanmay_mirgal_026"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/tanmay-mirgal"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" title="LinkedIn" /></a>
+&nbsp;
+<a href="mailto:tanmaymirgal26@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Hire Me" title="Hire Me" /></a>
+&nbsp;
+<a href="https://www.kaggle.com/tanmayjitendramirgal"><img src="https://api.iconify.design/simple-icons/kaggle.svg?height=48&color=%2320BEFF" height="48" alt="Kaggle" title="Kaggle" /></a>
+&nbsp;
+<a href="https://leetcode.com/u/Tanmay_Mirgal/"><img src="https://api.iconify.design/simple-icons/leetcode.svg?height=48&color=%23FFA116" height="48" alt="LeetCode" title="LeetCode" /></a>
+&nbsp;
+<a href="https://tanmay-dev-81mf.vercel.app/"><img src="https://api.iconify.design/mdi/web.svg?height=48&color=%2338BDF8" height="48" alt="Portfolio" title="Portfolio" /></a>
+&nbsp;
+<a href="https://gitlab.com/Tanmay-Mirgal"><img src="https://skillicons.dev/icons?i=gitlab" height="48" alt="GitLab" title="GitLab" /></a>
+&nbsp;
+<a href="https://discord.com/tanmay_mirgal_026"><img src="https://skillicons.dev/icons?i=discord" height="48" alt="Discord" title="Discord" /></a>
 
 <br/><br/>
 
 <!-- REAL LIVE COUNTERS — updates every visit -->
 ![Profile Views](https://komarev.com/ghpvc/?username=tanmay-mirgal&label=Profile+Views&color=0ea5e9&style=flat-square)
-![Open to Work](https://img.shields.io/badge/💼%20Open%20to%20Work-YES-22c55e?style=flat-square)
-![Freelance](https://img.shields.io/badge/🤝%20Freelance-Available-f97316?style=flat-square)
-![Followers](https://img.shields.io/github/followers/tanmay-mirgal?label=Followers&style=flat-square&color=a78bfa)
-![Stars](https://img.shields.io/github/stars/tanmay-mirgal?label=Total%20Stars&style=flat-square&color=f59e0b)
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-YES-22c55e?style=flat-square&logo=githubsponsors&logoColor=white)
+![Freelance](https://img.shields.io/badge/Freelance-Available-f97316?style=flat-square&logo=handshake&logoColor=white)
+![Followers](https://img.shields.io/github/followers/tanmay-mirgal?label=Followers&style=flat-square&logo=github&color=a78bfa)
+![Stars](https://img.shields.io/github/stars/tanmay-mirgal?label=Total%20Stars&style=flat-square&logo=github&color=f59e0b)
 
 </div>
 
